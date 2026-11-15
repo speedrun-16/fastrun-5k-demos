@@ -6,9 +6,9 @@ Personal best demo archive for the 5K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 14 |
-| Archived PBs | 17 |
-| Latest Update | 2026-09-20 |
+| Maps | 15 |
+| Archived PBs | 18 |
+| Latest Update | 2026-11-14 |
 
 ## Structure
 

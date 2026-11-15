@@ -1,13 +1,19 @@
 {
   "category": 14,
   "categoryName": "5K Run",
-  "updatedAt": "2026-09-20T18:00:20.947Z",
+  "updatedAt": "2026-11-15T00:00:08.667Z",
   "maps": {
     "speedrun_pupsik": {
       "n": 1,
       "best": 1396,
       "at": "2026-06-07T12:24:57Z",
       "manifest": "maps/speedrun_pupsik/manifest.json"
+    },
+    "speedrun_wonderland5_beta1": {
+      "n": 1,
+      "best": 1830,
+      "at": "2026-11-14T21:37:27.000Z",
+      "manifest": "maps/speedrun_wonderland5_beta1/manifest.json"
     },
     "speedrun_jeans_short": {
       "n": 1,
