@@ -1,33 +1,33 @@
 {
   "map": "speedrun_wonderland5_beta1",
-  "updatedAt": "2026-11-15T00:00:08.667Z",
+  "updatedAt": "2026-11-23T00:00:00.535Z",
   "runs": [
     {
-      "uid": "0CVGI3ZUH",
-      "rid": 98202,
-      "hash": "1e272e0ada6e02e74f1f7dc00839018b6d9339778c78d3629a8e2a102d9a40db",
-      "t": 1830,
+      "uid": "9ZA9MNNVF",
+      "rid": 98663,
+      "hash": "bf960a1929ea6e5aa7c939817e9d2ac10782809ea3273105fd7d371c60f65137",
+      "t": 1667,
       "sid": "STEAM_0:1:87291981",
-      "at": "2026-11-14T21:37:27.000Z",
-      "zip": "00001830_STEAM_0_1_87291981_20261114-213727.zip",
+      "at": "2026-11-22T19:53:39.000Z",
+      "zip": "00001667_STEAM_0_1_87291981_20261122-195339.zip",
       "files": [
         {
           "type": "dem",
-          "name": "speedrun_wonderland5_beta1-20261114-#0CVGI3ZUH.dem",
+          "name": "speedrun_wonderland5_beta1-20261122-#9ZA9MNNVF.dem",
           "off": 80,
-          "size": 42978
+          "size": 46853
         },
         {
           "type": "analysis",
-          "name": "speedrun_wonderland5_beta1-20261114-#0CVGI3ZUH.analysis.json",
-          "off": 43148,
-          "size": 64323
+          "name": "speedrun_wonderland5_beta1-20261122-#9ZA9MNNVF.analysis.json",
+          "off": 47023,
+          "size": 95492
         },
         {
           "type": "replay",
-          "name": "98202.replay.xz",
-          "off": 107516,
-          "size": 6520
+          "name": "98663.replay.xz",
+          "off": 142560,
+          "size": 6164
         }
       ]
     }
