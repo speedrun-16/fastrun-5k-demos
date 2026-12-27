@@ -1,7 +1,7 @@
 {
   "category": 14,
   "categoryName": "5K Run",
-  "updatedAt": "2026-11-23T00:00:00.535Z",
+  "updatedAt": "2026-12-27T00:00:00.104Z",
   "maps": {
     "speedrun_pupsik": {
       "n": 1,
@@ -39,6 +39,12 @@
       "at": "2026-05-10T10:04:52Z",
       "manifest": "maps/speedrun_pool_simple/manifest.json"
     },
+    "deathrun_3dust_1": {
+      "n": 1,
+      "best": 2621,
+      "at": "2026-12-26T21:07:02.000Z",
+      "manifest": "maps/deathrun_3dust_1/manifest.json"
+    },
     "speedrun_mnogostrafe2": {
       "n": 1,
       "best": 13163,
@@ -50,6 +56,12 @@
       "best": 1279,
       "at": "2026-09-20T17:56:13.000Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
+    },
+    "deathrun_projetocs2": {
+      "n": 1,
+      "best": 3398,
+      "at": "2026-12-26T20:23:24.000Z",
+      "manifest": "maps/deathrun_projetocs2/manifest.json"
     },
     "speedrun_enemy_easy": {
       "n": 1,

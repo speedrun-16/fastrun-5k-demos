@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_3dust_1",
+  "updatedAt": "2026-12-27T00:00:00.104Z",
+  "runs": [
+    {
+      "uid": "660Z18K13",
+      "rid": 102128,
+      "hash": "51d5cba757095fe188dba806a84e9104911498f0bca450a25847aee6276c4770",
+      "t": 2621,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-26T21:07:02.000Z",
+      "zip": "00002621_STEAM_0_1_87291981_20261226-210702.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_3dust_1-20261226-#660Z18K13.dem",
+          "off": 70,
+          "size": 50542
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_3dust_1-20261226-#660Z18K13.analysis.json",
+          "off": 50692,
+          "size": 9005
+        },
+        {
+          "type": "replay",
+          "name": "102128.replay.xz",
+          "off": 59743,
+          "size": 8648
+        }
+      ]
+    }
+  ]
+}
