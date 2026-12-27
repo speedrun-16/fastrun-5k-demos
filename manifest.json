@@ -1,7 +1,7 @@
 {
   "category": 14,
   "categoryName": "5K Run",
-  "updatedAt": "2026-12-27T00:00:00.104Z",
+  "updatedAt": "2026-12-27T12:00:00.527Z",
   "maps": {
     "speedrun_pupsik": {
       "n": 1,
@@ -80,6 +80,12 @@
       "best": 1276,
       "at": "2026-07-27T20:00:50.000Z",
       "manifest": "maps/speedrun_small_white/manifest.json"
+    },
+    "speedrun_stref_amazon": {
+      "n": 1,
+      "best": 3905,
+      "at": "2026-12-27T11:03:41.000Z",
+      "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "speedrun_20min": {
       "n": 1,

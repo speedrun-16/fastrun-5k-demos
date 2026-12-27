@@ -6,9 +6,9 @@ Map-level archive directory for the 5K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 17 |
-| Archived PBs | 20 |
-| Latest Update | 2026-12-26 |
+| Maps | 18 |
+| Archived PBs | 21 |
+| Latest Update | 2026-12-27 |
 
 ## Structure
 
